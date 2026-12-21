@@ -1,0 +1,126 @@
+{
+  "protocol_sha": "2d1f697196a28be8f669f2b475101e6922f3a4a5d4cdb6f9408ba9b973ac47fa",
+  "formal_episodes": 200,
+  "paired_blocks": 40,
+  "denoise": 5,
+  "horizon": 10,
+  "replan": 5,
+  "injected_ms": [
+    0
+  ],
+  "success_basis": "native goal conjunction from trajectory, no physics rerun",
+  "clock": "delay replay, not wallclock async",
+  "by_task": {
+    "spatial": {
+      "sync": {
+        "n": 20,
+        "success": 20,
+        "ticks": 3537,
+        "holds": 1339,
+        "calls": 450
+      },
+      "async": {
+        "n": 20,
+        "success": 20,
+        "ticks": 2106,
+        "holds": 60,
+        "calls": 419
+      },
+      "rtc": {
+        "n": 20,
+        "success": 20,
+        "ticks": 2152,
+        "holds": 60,
+        "calls": 425
+      },
+      "post_ema": {
+        "n": 20,
+        "success": 20,
+        "ticks": 2286,
+        "holds": 60,
+        "calls": 453
+      },
+      "tcs": {
+        "n": 20,
+        "success": 19,
+        "ticks": 3003,
+        "holds": 60,
+        "calls": 597
+      }
+    },
+    "long": {
+      "sync": {
+        "n": 20,
+        "success": 17,
+        "ticks": 8563,
+        "holds": 3221,
+        "calls": 1074
+      },
+      "async": {
+        "n": 20,
+        "success": 16,
+        "ticks": 6276,
+        "holds": 60,
+        "calls": 1251
+      },
+      "rtc": {
+        "n": 20,
+        "success": 16,
+        "ticks": 6323,
+        "holds": 60,
+        "calls": 1260
+      },
+      "post_ema": {
+        "n": 20,
+        "success": 17,
+        "ticks": 6240,
+        "holds": 60,
+        "calls": 1246
+      },
+      "tcs": {
+        "n": 20,
+        "success": 12,
+        "ticks": 7201,
+        "holds": 60,
+        "calls": 1437
+      }
+    },
+    "all": {
+      "sync": {
+        "n": 40,
+        "success": 37,
+        "ticks": 12100,
+        "holds": 4560,
+        "calls": 1524
+      },
+      "async": {
+        "n": 40,
+        "success": 36,
+        "ticks": 8382,
+        "holds": 120,
+        "calls": 1670
+      },
+      "rtc": {
+        "n": 40,
+        "success": 36,
+        "ticks": 8475,
+        "holds": 120,
+        "calls": 1685
+      },
+      "post_ema": {
+        "n": 40,
+        "success": 37,
+        "ticks": 8526,
+        "holds": 120,
+        "calls": 1699
+      },
+      "tcs": {
+        "n": 40,
+        "success": 31,
+        "ticks": 10204,
+        "holds": 120,
+        "calls": 2034
+      }
+    }
+  }
+}

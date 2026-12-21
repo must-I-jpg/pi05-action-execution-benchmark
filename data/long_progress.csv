@@ -1,0 +1,6 @@
+method,trials,ever_inside,final_inside,final_closed,final_both,inside_reversals,closed_reversals
+sync,20,18,18,17,17,2,0
+async,20,17,17,16,16,1,0
+rtc,20,17,17,16,16,0,0
+post_ema,20,19,19,17,17,4,0
+tcs,20,15,15,12,12,0,0

@@ -1,0 +1,16 @@
+method,task,jerk_matched_m_s3,jerk_full_m_s3,call_p50_ms,call_p95_ms,call_max_ms
+sync,spatial,23.5,22.6,,,
+sync,long,11.9,16.4,,,
+sync,all,17.7,19.5,121.1,125.5,137.8
+async,spatial,5.1,5.1,,,
+async,long,8.3,7.9,,,
+async,all,6.7,6.5,120.9,125.4,140.5
+rtc,spatial,4.9,4.9,,,
+rtc,long,6.4,7.9,,,
+rtc,all,5.7,6.4,179.1,182.8,191.9
+post_ema,spatial,4.5,4.3,,,
+post_ema,long,5.6,5.6,,,
+post_ema,all,5.1,5.0,120.8,124.8,138.1
+tcs,spatial,5.1,6.0,,,
+tcs,long,6.0,6.0,,,
+tcs,all,5.5,6.0,121.0,125.2,141.0
